@@ -1,0 +1,4 @@
+openai==2.20.0
+numpy==2.4.2
+python-dotenv==1.2.1
+tqdm==4.67.3

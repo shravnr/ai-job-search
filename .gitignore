@@ -1,0 +1,20 @@
+# Data files
+data/jobs.jsonl
+
+# Environment
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS
+.DS_Store

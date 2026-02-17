@@ -1,0 +1,5141 @@
+[
+  {
+    "timestamp": "2026-02-12T13:59:56.632813",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 318,
+    "completion_tokens": 71,
+    "total_tokens": 389,
+    "cumulative_total": 389
+  },
+  {
+    "timestamp": "2026-02-12T14:00:12.097015",
+    "query": "remote senior ML engineer roles at fast-growing startups in fintech",
+    "type": "initial",
+    "prompt_tokens": 334,
+    "completion_tokens": 74,
+    "total_tokens": 408,
+    "cumulative_total": 408
+  },
+  {
+    "timestamp": "2026-02-12T14:00:34.593179",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 318,
+    "completion_tokens": 67,
+    "total_tokens": 385,
+    "cumulative_total": 385
+  },
+  {
+    "timestamp": "2026-02-12T14:00:36.802981",
+    "query": "at nonprofits",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 77,
+    "total_tokens": 389,
+    "cumulative_total": 774
+  },
+  {
+    "timestamp": "2026-02-12T14:00:38.883770",
+    "query": "make it remote",
+    "type": "refinement",
+    "prompt_tokens": 407,
+    "completion_tokens": 78,
+    "total_tokens": 485,
+    "cumulative_total": 1259
+  },
+  {
+    "timestamp": "2026-02-12T14:14:28.077515",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 318,
+    "completion_tokens": 67,
+    "total_tokens": 385,
+    "cumulative_total": 385
+  },
+  {
+    "timestamp": "2026-02-12T14:14:29.684340",
+    "query": "at nonprofits",
+    "type": "refinement",
+    "prompt_tokens": 320,
+    "completion_tokens": 77,
+    "total_tokens": 397,
+    "cumulative_total": 782
+  },
+  {
+    "timestamp": "2026-02-12T14:14:31.436304",
+    "query": "make it remote",
+    "type": "refinement",
+    "prompt_tokens": 423,
+    "completion_tokens": 78,
+    "total_tokens": 501,
+    "cumulative_total": 1283
+  },
+  {
+    "timestamp": "2026-02-12T14:16:32.290458",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 318,
+    "completion_tokens": 67,
+    "total_tokens": 385,
+    "cumulative_total": 385
+  },
+  {
+    "timestamp": "2026-02-12T14:16:33.924831",
+    "query": "at nonprofits",
+    "type": "refinement",
+    "prompt_tokens": 320,
+    "completion_tokens": 77,
+    "total_tokens": 397,
+    "cumulative_total": 782
+  },
+  {
+    "timestamp": "2026-02-12T14:16:35.958864",
+    "query": "make it remote",
+    "type": "refinement",
+    "prompt_tokens": 423,
+    "completion_tokens": 78,
+    "total_tokens": 501,
+    "cumulative_total": 1283
+  },
+  {
+    "timestamp": "2026-02-12T15:06:20.269630",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 318,
+    "completion_tokens": 71,
+    "total_tokens": 389,
+    "cumulative_total": 389
+  },
+  {
+    "timestamp": "2026-02-12T15:06:22.167614",
+    "query": "make it remote",
+    "type": "refinement",
+    "prompt_tokens": 326,
+    "completion_tokens": 77,
+    "total_tokens": 403,
+    "cumulative_total": 792
+  },
+  {
+    "timestamp": "2026-02-12T15:06:24.293324",
+    "query": "senior level only",
+    "type": "refinement",
+    "prompt_tokens": 430,
+    "completion_tokens": 78,
+    "total_tokens": 508,
+    "cumulative_total": 1300
+  },
+  {
+    "timestamp": "2026-02-12T15:35:30.531798",
+    "query": "software engineering jobs",
+    "type": "initial",
+    "prompt_tokens": 318,
+    "completion_tokens": 71,
+    "total_tokens": 389,
+    "cumulative_total": 389
+  },
+  {
+    "timestamp": "2026-02-12T15:35:57.615901",
+    "query": "I need onsite below 4 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 332,
+    "completion_tokens": 80,
+    "total_tokens": 412,
+    "cumulative_total": 801
+  },
+  {
+    "timestamp": "2026-02-12T15:36:13.526926",
+    "query": "onsite",
+    "type": "refinement",
+    "prompt_tokens": 437,
+    "completion_tokens": 80,
+    "total_tokens": 517,
+    "cumulative_total": 1318
+  },
+  {
+    "timestamp": "2026-02-12T15:48:53.964521",
+    "query": "software engineering jobs",
+    "type": "initial",
+    "prompt_tokens": 318,
+    "completion_tokens": 71,
+    "total_tokens": 389,
+    "cumulative_total": 389
+  },
+  {
+    "timestamp": "2026-02-12T15:49:49.361206",
+    "query": "I need only onsite and mid level",
+    "type": "refinement",
+    "prompt_tokens": 330,
+    "completion_tokens": 80,
+    "total_tokens": 410,
+    "cumulative_total": 799
+  },
+  {
+    "timestamp": "2026-02-12T15:50:03.793613",
+    "query": "Only in the west",
+    "type": "refinement",
+    "prompt_tokens": 437,
+    "completion_tokens": 81,
+    "total_tokens": 518,
+    "cumulative_total": 1317
+  },
+  {
+    "timestamp": "2026-02-12T15:50:13.266380",
+    "query": "only in the east",
+    "type": "refinement",
+    "prompt_tokens": 545,
+    "completion_tokens": 81,
+    "total_tokens": 626,
+    "cumulative_total": 1943
+  },
+  {
+    "timestamp": "2026-02-12T16:13:04.352857",
+    "query": "senior ML roles at fast-growing startups on the east coast",
+    "type": "initial",
+    "prompt_tokens": 1241,
+    "completion_tokens": 293,
+    "total_tokens": 1534,
+    "cumulative_total": 1534
+  },
+  {
+    "timestamp": "2026-02-12T16:15:20.647003",
+    "query": "software engineer with 3 years of experience",
+    "type": "initial",
+    "prompt_tokens": 1233,
+    "completion_tokens": 121,
+    "total_tokens": 1354,
+    "cumulative_total": 1354
+  },
+  {
+    "timestamp": "2026-02-12T16:15:22.893130",
+    "query": "jobs at mission-driven companies",
+    "type": "initial",
+    "prompt_tokens": 1227,
+    "completion_tokens": 78,
+    "total_tokens": 1305,
+    "cumulative_total": 2659
+  },
+  {
+    "timestamp": "2026-02-12T16:15:25.601902",
+    "query": "Python developer roles",
+    "type": "initial",
+    "prompt_tokens": 1223,
+    "completion_tokens": 120,
+    "total_tokens": 1343,
+    "cumulative_total": 4002
+  },
+  {
+    "timestamp": "2026-02-12T16:15:28.085847",
+    "query": "data science jobs paying over 150k",
+    "type": "initial",
+    "prompt_tokens": 1233,
+    "completion_tokens": 121,
+    "total_tokens": 1354,
+    "cumulative_total": 5356
+  },
+  {
+    "timestamp": "2026-02-12T16:15:30.564031",
+    "query": "companies with good work-life balance",
+    "type": "initial",
+    "prompt_tokens": 1229,
+    "completion_tokens": 86,
+    "total_tokens": 1315,
+    "cumulative_total": 6671
+  },
+  {
+    "timestamp": "2026-02-12T16:15:36.814052",
+    "query": "entry level positions at cutting-edge AI companies in the midwest",
+    "type": "initial",
+    "prompt_tokens": 1241,
+    "completion_tokens": 273,
+    "total_tokens": 1514,
+    "cumulative_total": 8185
+  },
+  {
+    "timestamp": "2026-02-12T16:18:51.593526",
+    "query": "software engineering jobs",
+    "type": "initial",
+    "prompt_tokens": 1320,
+    "completion_tokens": 71,
+    "total_tokens": 1391,
+    "cumulative_total": 1391
+  },
+  {
+    "timestamp": "2026-02-12T16:18:57.117297",
+    "query": "senior ML roles at startups on the east coast",
+    "type": "initial",
+    "prompt_tokens": 1334,
+    "completion_tokens": 284,
+    "total_tokens": 1618,
+    "cumulative_total": 3009
+  },
+  {
+    "timestamp": "2026-02-12T16:19:00.096378",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1320,
+    "completion_tokens": 78,
+    "total_tokens": 1398,
+    "cumulative_total": 4407
+  },
+  {
+    "timestamp": "2026-02-12T16:19:02.847046",
+    "query": "on the east coast",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 117,
+    "total_tokens": 426,
+    "cumulative_total": 4833
+  },
+  {
+    "timestamp": "2026-02-12T16:20:46.076548",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1320,
+    "completion_tokens": 75,
+    "total_tokens": 1395,
+    "cumulative_total": 1395
+  },
+  {
+    "timestamp": "2026-02-12T16:20:48.699406",
+    "query": "on the east coast",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 114,
+    "total_tokens": 419,
+    "cumulative_total": 1814
+  },
+  {
+    "timestamp": "2026-02-12T16:21:36.558344",
+    "query": "jobs on the east coast",
+    "type": "initial",
+    "prompt_tokens": 1324,
+    "completion_tokens": 107,
+    "total_tokens": 1431,
+    "cumulative_total": 1431
+  },
+  {
+    "timestamp": "2026-02-12T16:22:19.056835",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1320,
+    "completion_tokens": 78,
+    "total_tokens": 1398,
+    "cumulative_total": 1398
+  },
+  {
+    "timestamp": "2026-02-12T16:22:21.564895",
+    "query": "on the east coast",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 117,
+    "total_tokens": 426,
+    "cumulative_total": 1824
+  },
+  {
+    "timestamp": "2026-02-12T16:24:18.583690",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-12T16:24:24.670950",
+    "query": "on the east coast",
+    "type": "refinement",
+    "prompt_tokens": 571,
+    "completion_tokens": 191,
+    "total_tokens": 762,
+    "cumulative_total": 1990
+  },
+  {
+    "timestamp": "2026-02-12T16:30:15.881641",
+    "query": "looking for something in data or analytics",
+    "type": "initial",
+    "prompt_tokens": 1161,
+    "completion_tokens": 80,
+    "total_tokens": 1241,
+    "cumulative_total": 1241
+  },
+  {
+    "timestamp": "2026-02-12T16:30:36.813726",
+    "query": "somewhere on the east coast?",
+    "type": "refinement",
+    "prompt_tokens": 585,
+    "completion_tokens": 197,
+    "total_tokens": 782,
+    "cumulative_total": 2023
+  },
+  {
+    "timestamp": "2026-02-12T16:30:59.844306",
+    "query": "actually, I want remote jobs",
+    "type": "refinement",
+    "prompt_tokens": 692,
+    "completion_tokens": 147,
+    "total_tokens": 839,
+    "cumulative_total": 2862
+  },
+  {
+    "timestamp": "2026-02-12T16:31:16.641640",
+    "query": "and I'm pretty senior, like 5+ years experience",
+    "type": "refinement",
+    "prompt_tokens": 652,
+    "completion_tokens": 188,
+    "total_tokens": 840,
+    "cumulative_total": 3702
+  },
+  {
+    "timestamp": "2026-02-12T16:31:28.311479",
+    "query": "preferably at a company that's mission-driven or doing social good",
+    "type": "refinement",
+    "prompt_tokens": 700,
+    "completion_tokens": 223,
+    "total_tokens": 923,
+    "cumulative_total": 4625
+  },
+  {
+    "timestamp": "2026-02-12T16:32:36.925273",
+    "query": "looking for something in data or analytics",
+    "type": "initial",
+    "prompt_tokens": 1161,
+    "completion_tokens": 76,
+    "total_tokens": 1237,
+    "cumulative_total": 1237
+  },
+  {
+    "timestamp": "2026-02-12T16:32:41.314269",
+    "query": "somewhere on the east coast",
+    "type": "refinement",
+    "prompt_tokens": 580,
+    "completion_tokens": 192,
+    "total_tokens": 772,
+    "cumulative_total": 2009
+  },
+  {
+    "timestamp": "2026-02-12T16:32:45.310856",
+    "query": "actually, I want remote jobs",
+    "type": "refinement",
+    "prompt_tokens": 687,
+    "completion_tokens": 142,
+    "total_tokens": 829,
+    "cumulative_total": 2838
+  },
+  {
+    "timestamp": "2026-02-12T16:35:18.093314",
+    "query": "data analytics",
+    "type": "initial",
+    "prompt_tokens": 1151,
+    "completion_tokens": 72,
+    "total_tokens": 1223,
+    "cumulative_total": 1223
+  },
+  {
+    "timestamp": "2026-02-12T16:36:09.524715",
+    "query": "data analytics",
+    "type": "initial",
+    "prompt_tokens": 1151,
+    "completion_tokens": 72,
+    "total_tokens": 1223,
+    "cumulative_total": 1223
+  },
+  {
+    "timestamp": "2026-02-12T16:36:13.083490",
+    "query": "actually, I want remote jobs",
+    "type": "refinement",
+    "prompt_tokens": 857,
+    "completion_tokens": 127,
+    "total_tokens": 984,
+    "cumulative_total": 2207
+  },
+  {
+    "timestamp": "2026-02-12T16:37:40.512535",
+    "query": "looking for something in data or analytics",
+    "type": "initial",
+    "prompt_tokens": 1161,
+    "completion_tokens": 80,
+    "total_tokens": 1241,
+    "cumulative_total": 1241
+  },
+  {
+    "timestamp": "2026-02-12T16:38:00.413056",
+    "query": "somewhere on the east coast?",
+    "type": "refinement",
+    "prompt_tokens": 872,
+    "completion_tokens": 202,
+    "total_tokens": 1074,
+    "cumulative_total": 2315
+  },
+  {
+    "timestamp": "2026-02-12T16:38:26.725867",
+    "query": "actually, I want remote jobs",
+    "type": "refinement",
+    "prompt_tokens": 984,
+    "completion_tokens": 250,
+    "total_tokens": 1234,
+    "cumulative_total": 3549
+  },
+  {
+    "timestamp": "2026-02-12T16:38:43.001033",
+    "query": "also I'm pretty senior, like 5+ years experience",
+    "type": "refinement",
+    "prompt_tokens": 1042,
+    "completion_tokens": 298,
+    "total_tokens": 1340,
+    "cumulative_total": 4889
+  },
+  {
+    "timestamp": "2026-02-12T16:47:32.416154",
+    "query": "looking for something in data or analytics",
+    "type": "initial",
+    "prompt_tokens": 1161,
+    "completion_tokens": 76,
+    "total_tokens": 1237,
+    "cumulative_total": 1237
+  },
+  {
+    "timestamp": "2026-02-12T16:47:46.122941",
+    "query": "somewhere on the east coast?",
+    "type": "refinement",
+    "prompt_tokens": 867,
+    "completion_tokens": 197,
+    "total_tokens": 1064,
+    "cumulative_total": 2301
+  },
+  {
+    "timestamp": "2026-02-12T16:48:27.845319",
+    "query": "actually, I want remote jobs",
+    "type": "refinement",
+    "prompt_tokens": 979,
+    "completion_tokens": 245,
+    "total_tokens": 1224,
+    "cumulative_total": 3525
+  },
+  {
+    "timestamp": "2026-02-12T16:50:00.780346",
+    "query": "data analytics",
+    "type": "initial",
+    "prompt_tokens": 1151,
+    "completion_tokens": 72,
+    "total_tokens": 1223,
+    "cumulative_total": 1223
+  },
+  {
+    "timestamp": "2026-02-12T16:50:04.820712",
+    "query": "east coast",
+    "type": "refinement",
+    "prompt_tokens": 849,
+    "completion_tokens": 197,
+    "total_tokens": 1046,
+    "cumulative_total": 2269
+  },
+  {
+    "timestamp": "2026-02-12T16:54:16.495188",
+    "query": "looking for something in data or analytics",
+    "type": "initial",
+    "prompt_tokens": 1161,
+    "completion_tokens": 76,
+    "total_tokens": 1237,
+    "cumulative_total": 1237
+  },
+  {
+    "timestamp": "2026-02-12T16:54:37.567339",
+    "query": "remote jobs please",
+    "type": "refinement",
+    "prompt_tokens": 861,
+    "completion_tokens": 132,
+    "total_tokens": 993,
+    "cumulative_total": 2230
+  },
+  {
+    "timestamp": "2026-02-12T16:55:04.295354",
+    "query": "I prefer east coast",
+    "type": "refinement",
+    "prompt_tokens": 907,
+    "completion_tokens": 250,
+    "total_tokens": 1157,
+    "cumulative_total": 3387
+  },
+  {
+    "timestamp": "2026-02-12T16:59:19.426544",
+    "query": "looking for something in data or analytics",
+    "type": "initial",
+    "prompt_tokens": 1161,
+    "completion_tokens": 80,
+    "total_tokens": 1241,
+    "cumulative_total": 1241
+  },
+  {
+    "timestamp": "2026-02-12T16:59:49.789709",
+    "query": "somewhere on the east coast?",
+    "type": "refinement",
+    "prompt_tokens": 872,
+    "completion_tokens": 202,
+    "total_tokens": 1074,
+    "cumulative_total": 2315
+  },
+  {
+    "timestamp": "2026-02-12T17:00:18.567301",
+    "query": "I have 5+ years of experience",
+    "type": "refinement",
+    "prompt_tokens": 988,
+    "completion_tokens": 253,
+    "total_tokens": 1241,
+    "cumulative_total": 3556
+  },
+  {
+    "timestamp": "2026-02-12T17:01:10.920030",
+    "query": "actually, I prefer onsite",
+    "type": "refinement",
+    "prompt_tokens": 1035,
+    "completion_tokens": 303,
+    "total_tokens": 1338,
+    "cumulative_total": 4894
+  },
+  {
+    "timestamp": "2026-02-13T11:27:17.016786",
+    "query": "software engineer jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 71,
+    "total_tokens": 1224,
+    "cumulative_total": 1224
+  },
+  {
+    "timestamp": "2026-02-13T11:33:05.698847",
+    "query": "swe jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 71,
+    "total_tokens": 1224,
+    "cumulative_total": 1224
+  },
+  {
+    "timestamp": "2026-02-13T11:35:42.370208",
+    "query": "fonding engineer jobs",
+    "type": "initial",
+    "prompt_tokens": 1155,
+    "completion_tokens": 75,
+    "total_tokens": 1230,
+    "cumulative_total": 1230
+  },
+  {
+    "timestamp": "2026-02-13T11:36:02.720335",
+    "query": "founding engineer jobs",
+    "type": "initial",
+    "prompt_tokens": 1155,
+    "completion_tokens": 140,
+    "total_tokens": 1295,
+    "cumulative_total": 2525
+  },
+  {
+    "timestamp": "2026-02-13T11:41:55.411244",
+    "query": "founding engineer",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 189,
+    "total_tokens": 1342,
+    "cumulative_total": 1342
+  },
+  {
+    "timestamp": "2026-02-13T12:15:31.556383",
+    "query": "jobs in data science",
+    "type": "initial",
+    "prompt_tokens": 1155,
+    "completion_tokens": 75,
+    "total_tokens": 1230,
+    "cumulative_total": 1230
+  },
+  {
+    "timestamp": "2026-02-13T12:17:27.250322",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:18:59.948362",
+    "query": "maybe remote?",
+    "type": "refinement",
+    "prompt_tokens": 854,
+    "completion_tokens": 131,
+    "total_tokens": 985,
+    "cumulative_total": 2213
+  },
+  {
+    "timestamp": "2026-02-13T12:19:22.678330",
+    "query": "I prefer jobs in west coast",
+    "type": "refinement",
+    "prompt_tokens": 909,
+    "completion_tokens": 183,
+    "total_tokens": 1092,
+    "cumulative_total": 3305
+  },
+  {
+    "timestamp": "2026-02-13T12:19:57.098910",
+    "query": "ok now show the ones in east coast",
+    "type": "refinement",
+    "prompt_tokens": 969,
+    "completion_tokens": 240,
+    "total_tokens": 1209,
+    "cumulative_total": 4514
+  },
+  {
+    "timestamp": "2026-02-13T12:24:19.950299",
+    "query": "ok now show the ones in east coast",
+    "type": "refinement",
+    "prompt_tokens": 845,
+    "completion_tokens": 128,
+    "total_tokens": 973,
+    "cumulative_total": 973
+  },
+  {
+    "timestamp": "2026-02-13T12:24:54.327304",
+    "query": "ok now show the ones in east coast",
+    "type": "refinement",
+    "prompt_tokens": 845,
+    "completion_tokens": 128,
+    "total_tokens": 973,
+    "cumulative_total": 973
+  },
+  {
+    "timestamp": "2026-02-13T12:26:11.461725",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:26:18.623956",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:26:27.942365",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 174,
+    "total_tokens": 1074,
+    "cumulative_total": 3285
+  },
+  {
+    "timestamp": "2026-02-13T12:26:40.533969",
+    "query": "actually east coast instead",
+    "type": "refinement",
+    "prompt_tokens": 948,
+    "completion_tokens": 231,
+    "total_tokens": 1179,
+    "cumulative_total": 4464
+  },
+  {
+    "timestamp": "2026-02-13T12:27:20.756892",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:27:23.938426",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:27:27.313067",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 183,
+    "total_tokens": 1083,
+    "cumulative_total": 3294
+  },
+  {
+    "timestamp": "2026-02-13T12:27:33.437555",
+    "query": "actually east coast instead",
+    "type": "refinement",
+    "prompt_tokens": 957,
+    "completion_tokens": 249,
+    "total_tokens": 1206,
+    "cumulative_total": 4500
+  },
+  {
+    "timestamp": "2026-02-13T12:29:05.513250",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:29:08.379288",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:29:12.467511",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 174,
+    "total_tokens": 1074,
+    "cumulative_total": 3285
+  },
+  {
+    "timestamp": "2026-02-13T12:29:17.103040",
+    "query": "actually east coast instead",
+    "type": "refinement",
+    "prompt_tokens": 948,
+    "completion_tokens": 231,
+    "total_tokens": 1179,
+    "cumulative_total": 4464
+  },
+  {
+    "timestamp": "2026-02-13T12:30:09.378077",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:30:13.887997",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:30:17.816088",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 174,
+    "total_tokens": 1074,
+    "cumulative_total": 3285
+  },
+  {
+    "timestamp": "2026-02-13T12:30:22.542604",
+    "query": "actually east coast instead",
+    "type": "refinement",
+    "prompt_tokens": 948,
+    "completion_tokens": 231,
+    "total_tokens": 1179,
+    "cumulative_total": 4464
+  },
+  {
+    "timestamp": "2026-02-13T12:30:49.111949",
+    "query": "jobs on the east coast",
+    "type": "initial",
+    "prompt_tokens": 1157,
+    "completion_tokens": 107,
+    "total_tokens": 1264,
+    "cumulative_total": 1264
+  },
+  {
+    "timestamp": "2026-02-13T12:31:25.716755",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:31:28.221218",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:31:32.577563",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 183,
+    "total_tokens": 1083,
+    "cumulative_total": 3294
+  },
+  {
+    "timestamp": "2026-02-13T12:33:10.558428",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:33:13.758395",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:33:17.884639",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 174,
+    "total_tokens": 1074,
+    "cumulative_total": 3285
+  },
+  {
+    "timestamp": "2026-02-13T12:33:22.289580",
+    "query": "actually east coast instead",
+    "type": "refinement",
+    "prompt_tokens": 948,
+    "completion_tokens": 231,
+    "total_tokens": 1179,
+    "cumulative_total": 1179
+  },
+  {
+    "timestamp": "2026-02-13T12:38:54.910071",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:38:57.504950",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:39:02.120063",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 183,
+    "total_tokens": 1083,
+    "cumulative_total": 3294
+  },
+  {
+    "timestamp": "2026-02-13T12:39:07.850807",
+    "query": "actually east coast instead",
+    "type": "refinement",
+    "prompt_tokens": 957,
+    "completion_tokens": 249,
+    "total_tokens": 1206,
+    "cumulative_total": 1206
+  },
+  {
+    "timestamp": "2026-02-13T12:39:53.123892",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:39:55.881896",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 852,
+    "completion_tokens": 131,
+    "total_tokens": 983,
+    "cumulative_total": 2211
+  },
+  {
+    "timestamp": "2026-02-13T12:39:59.455928",
+    "query": "west coast",
+    "type": "refinement",
+    "prompt_tokens": 900,
+    "completion_tokens": 183,
+    "total_tokens": 1083,
+    "cumulative_total": 3294
+  },
+  {
+    "timestamp": "2026-02-13T12:45:58.389161",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1153,
+    "completion_tokens": 75,
+    "total_tokens": 1228,
+    "cumulative_total": 1228
+  },
+  {
+    "timestamp": "2026-02-13T12:46:44.656384",
+    "query": "I have 5+ years of experience",
+    "type": "refinement",
+    "prompt_tokens": 866,
+    "completion_tokens": 134,
+    "total_tokens": 1000,
+    "cumulative_total": 2228
+  },
+  {
+    "timestamp": "2026-02-13T12:47:11.332112",
+    "query": "maybe just remote jobs?",
+    "type": "refinement",
+    "prompt_tokens": 914,
+    "completion_tokens": 182,
+    "total_tokens": 1096,
+    "cumulative_total": 3324
+  },
+  {
+    "timestamp": "2026-02-13T12:47:49.460685",
+    "query": "mission driven companies?",
+    "type": "refinement",
+    "prompt_tokens": 956,
+    "completion_tokens": 252,
+    "total_tokens": 1208,
+    "cumulative_total": 4532
+  },
+  {
+    "timestamp": "2026-02-13T12:48:03.709697",
+    "query": "something in AI",
+    "type": "refinement",
+    "prompt_tokens": 1025,
+    "completion_tokens": 322,
+    "total_tokens": 1347,
+    "cumulative_total": 5879
+  },
+  {
+    "timestamp": "2026-02-13T12:52:50.239626",
+    "query": "can you show me software engineering openings",
+    "type": "initial",
+    "prompt_tokens": 1161,
+    "completion_tokens": 71,
+    "total_tokens": 1232,
+    "cumulative_total": 1232
+  },
+  {
+    "timestamp": "2026-02-13T12:53:06.119856",
+    "query": "I have 3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 863,
+    "completion_tokens": 129,
+    "total_tokens": 992,
+    "cumulative_total": 2224
+  },
+  {
+    "timestamp": "2026-02-13T12:53:33.744615",
+    "query": "I am open to 0 to 3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 924,
+    "completion_tokens": 132,
+    "total_tokens": 1056,
+    "cumulative_total": 3280
+  },
+  {
+    "timestamp": "2026-02-13T12:53:50.538968",
+    "query": "qui",
+    "type": "refinement",
+    "prompt_tokens": 910,
+    "completion_tokens": 132,
+    "total_tokens": 1042,
+    "cumulative_total": 4322
+  },
+  {
+    "timestamp": "2026-02-13T12:55:09.377349",
+    "query": "software engineeing roels",
+    "type": "initial",
+    "prompt_tokens": 1157,
+    "completion_tokens": 78,
+    "total_tokens": 1235,
+    "cumulative_total": 1235
+  },
+  {
+    "timestamp": "2026-02-13T12:55:27.514719",
+    "query": "I looking for 0 to 3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 877,
+    "completion_tokens": 140,
+    "total_tokens": 1017,
+    "cumulative_total": 2252
+  },
+  {
+    "timestamp": "2026-02-13T12:56:16.670509",
+    "query": "I'm looking for 0 to 3 years of experience",
+    "type": "initial",
+    "prompt_tokens": 1169,
+    "completion_tokens": 64,
+    "total_tokens": 1233,
+    "cumulative_total": 1233
+  },
+  {
+    "timestamp": "2026-02-13T13:08:47.884742",
+    "query": "software engineering jobs",
+    "type": "initial",
+    "prompt_tokens": 1523,
+    "completion_tokens": 71,
+    "total_tokens": 1594,
+    "cumulative_total": 1594
+  },
+  {
+    "timestamp": "2026-02-13T13:09:18.495527",
+    "query": "with 0-3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 861,
+    "completion_tokens": 131,
+    "total_tokens": 992,
+    "cumulative_total": 2586
+  },
+  {
+    "timestamp": "2026-02-13T13:10:09.180781",
+    "query": "with 0-3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 838,
+    "completion_tokens": 108,
+    "total_tokens": 946,
+    "cumulative_total": 946
+  },
+  {
+    "timestamp": "2026-02-13T13:15:09.015864",
+    "query": "with 0-3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 861,
+    "completion_tokens": 115,
+    "total_tokens": 976,
+    "cumulative_total": 976
+  },
+  {
+    "timestamp": "2026-02-13T13:16:02.812132",
+    "query": "software engineering jobs",
+    "type": "initial",
+    "prompt_tokens": 1523,
+    "completion_tokens": 71,
+    "total_tokens": 1594,
+    "cumulative_total": 1594
+  },
+  {
+    "timestamp": "2026-02-13T13:16:16.125460",
+    "query": "0-3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 880,
+    "completion_tokens": 138,
+    "total_tokens": 1018,
+    "cumulative_total": 2612
+  },
+  {
+    "timestamp": "2026-02-13T13:16:33.933639",
+    "query": "remote jobs only",
+    "type": "refinement",
+    "prompt_tokens": 937,
+    "completion_tokens": 188,
+    "total_tokens": 1125,
+    "cumulative_total": 3737
+  },
+  {
+    "timestamp": "2026-02-15T19:40:34.345495",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 1523,
+    "completion_tokens": 75,
+    "total_tokens": 1598,
+    "cumulative_total": 1598
+  },
+  {
+    "timestamp": "2026-02-15T19:40:45.040786",
+    "query": "make it remot",
+    "type": "refinement",
+    "prompt_tokens": 879,
+    "completion_tokens": 131,
+    "total_tokens": 1010,
+    "cumulative_total": 2608
+  },
+  {
+    "timestamp": "2026-02-15T19:49:50.250365",
+    "query": "recruiter roles",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 82,
+    "total_tokens": 1607,
+    "cumulative_total": 1607
+  },
+  {
+    "timestamp": "2026-02-15T19:52:35.216560",
+    "query": "recruiter roles",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 82,
+    "total_tokens": 1607,
+    "cumulative_total": 1607
+  },
+  {
+    "timestamp": "2026-02-15T19:54:08.612346",
+    "query": "recruiter roles",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 82,
+    "total_tokens": 1607,
+    "cumulative_total": 1607
+  },
+  {
+    "timestamp": "2026-02-15T19:57:31.468304",
+    "query": "recruiter jobs",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 128,
+    "total_tokens": 1653,
+    "cumulative_total": 1653
+  },
+  {
+    "timestamp": "2026-02-15T19:57:48.967587",
+    "query": "other",
+    "type": "refinement",
+    "prompt_tokens": 929,
+    "completion_tokens": 136,
+    "total_tokens": 1065,
+    "cumulative_total": 2718
+  },
+  {
+    "timestamp": "2026-02-15T19:59:47.454328",
+    "query": "recruiter jobs",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 124,
+    "total_tokens": 1649,
+    "cumulative_total": 1649
+  },
+  {
+    "timestamp": "2026-02-15T19:59:59.826168",
+    "query": "recruiter roles",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 82,
+    "total_tokens": 1607,
+    "cumulative_total": 3256
+  },
+  {
+    "timestamp": "2026-02-15T20:01:09.721776",
+    "query": "recruiter jobs",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 128,
+    "total_tokens": 1653,
+    "cumulative_total": 1653
+  },
+  {
+    "timestamp": "2026-02-15T20:01:12.201052",
+    "query": "recruiter roles",
+    "type": "initial",
+    "prompt_tokens": 1525,
+    "completion_tokens": 82,
+    "total_tokens": 1607,
+    "cumulative_total": 3260
+  },
+  {
+    "timestamp": "2026-02-15T20:19:44.386650",
+    "query": "CEO jobs",
+    "type": "initial",
+    "prompt_tokens": 1981,
+    "completion_tokens": 75,
+    "total_tokens": 2056,
+    "cumulative_total": 2056
+  },
+  {
+    "timestamp": "2026-02-15T20:19:47.152678",
+    "query": "executive roles",
+    "type": "initial",
+    "prompt_tokens": 1983,
+    "completion_tokens": 86,
+    "total_tokens": 2069,
+    "cumulative_total": 4125
+  },
+  {
+    "timestamp": "2026-02-15T20:19:49.605600",
+    "query": "C-level positions",
+    "type": "initial",
+    "prompt_tokens": 1983,
+    "completion_tokens": 84,
+    "total_tokens": 2067,
+    "cumulative_total": 6192
+  },
+  {
+    "timestamp": "2026-02-15T20:19:51.913631",
+    "query": "chief technology officer",
+    "type": "initial",
+    "prompt_tokens": 1983,
+    "completion_tokens": 80,
+    "total_tokens": 2063,
+    "cumulative_total": 8255
+  },
+  {
+    "timestamp": "2026-02-15T20:19:53.324810",
+    "query": "VP of Engineering",
+    "type": "initial",
+    "prompt_tokens": 1983,
+    "completion_tokens": 75,
+    "total_tokens": 2058,
+    "cumulative_total": 10313
+  },
+  {
+    "timestamp": "2026-02-15T21:40:29.722340",
+    "query": "recruiting jobs",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 31,
+    "total_tokens": 556,
+    "cumulative_total": 556
+  },
+  {
+    "timestamp": "2026-02-15T21:40:40.323730",
+    "query": "recruiting roles",
+    "type": "refinement",
+    "prompt_tokens": 324,
+    "completion_tokens": 37,
+    "total_tokens": 361,
+    "cumulative_total": 917
+  },
+  {
+    "timestamp": "2026-02-15T21:43:12.539721",
+    "query": "recruiting roles",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 21,
+    "total_tokens": 546,
+    "cumulative_total": 546
+  },
+  {
+    "timestamp": "2026-02-15T21:43:34.507958",
+    "query": "mission driven companies",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 26,
+    "total_tokens": 338,
+    "cumulative_total": 884
+  },
+  {
+    "timestamp": "2026-02-15T21:43:41.402989",
+    "query": "only remote",
+    "type": "refinement",
+    "prompt_tokens": 314,
+    "completion_tokens": 29,
+    "total_tokens": 343,
+    "cumulative_total": 1227
+  },
+  {
+    "timestamp": "2026-02-15T21:43:55.528634",
+    "query": "I said remote jobs",
+    "type": "refinement",
+    "prompt_tokens": 320,
+    "completion_tokens": 30,
+    "total_tokens": 350,
+    "cumulative_total": 1577
+  },
+  {
+    "timestamp": "2026-02-15T21:47:43.085522",
+    "query": "recruting josb",
+    "type": "initial",
+    "prompt_tokens": 527,
+    "completion_tokens": 15,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-15T21:50:10.639845",
+    "query": "recruiting jobs",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 31,
+    "total_tokens": 556,
+    "cumulative_total": 556
+  },
+  {
+    "timestamp": "2026-02-15T21:50:26.909899",
+    "query": "in tech industries",
+    "type": "refinement",
+    "prompt_tokens": 322,
+    "completion_tokens": 35,
+    "total_tokens": 357,
+    "cumulative_total": 913
+  },
+  {
+    "timestamp": "2026-02-15T21:50:38.174811",
+    "query": "remote jobs",
+    "type": "refinement",
+    "prompt_tokens": 323,
+    "completion_tokens": 39,
+    "total_tokens": 362,
+    "cumulative_total": 1275
+  },
+  {
+    "timestamp": "2026-02-15T21:51:13.502387",
+    "query": "software engineer roles",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 14,
+    "total_tokens": 537,
+    "cumulative_total": 1812
+  },
+  {
+    "timestamp": "2026-02-15T21:51:32.789831",
+    "query": "entry level roles",
+    "type": "refinement",
+    "prompt_tokens": 304,
+    "completion_tokens": 16,
+    "total_tokens": 320,
+    "cumulative_total": 2132
+  },
+  {
+    "timestamp": "2026-02-15T21:52:02.452203",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 2674
+  },
+  {
+    "timestamp": "2026-02-15T21:52:21.293397",
+    "query": "onsite roles only",
+    "type": "refinement",
+    "prompt_tokens": 311,
+    "completion_tokens": 24,
+    "total_tokens": 335,
+    "cumulative_total": 3009
+  },
+  {
+    "timestamp": "2026-02-15T21:52:34.301275",
+    "query": "only west region",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 28,
+    "total_tokens": 343,
+    "cumulative_total": 3352
+  },
+  {
+    "timestamp": "2026-02-15T21:55:10.518536",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-15T21:55:37.784426",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 22,
+    "total_tokens": 327,
+    "cumulative_total": 869
+  },
+  {
+    "timestamp": "2026-02-15T21:55:48.278075",
+    "query": "senior level",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 27,
+    "total_tokens": 337,
+    "cumulative_total": 1206
+  },
+  {
+    "timestamp": "2026-02-15T21:55:58.586499",
+    "query": "east coast",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 28,
+    "total_tokens": 343,
+    "cumulative_total": 1549
+  },
+  {
+    "timestamp": "2026-02-16T09:36:09.625025",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 2091
+  },
+  {
+    "timestamp": "2026-02-16T09:36:58.701100",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T09:37:40.847699",
+    "query": "remote",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 845
+  },
+  {
+    "timestamp": "2026-02-16T09:40:40.541154",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T09:40:56.466740",
+    "query": "remote only please",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 14,
+    "total_tokens": 315,
+    "cumulative_total": 849
+  },
+  {
+    "timestamp": "2026-02-16T09:41:33.990273",
+    "query": "I have only 3 years of experience",
+    "type": "refinement",
+    "prompt_tokens": 314,
+    "completion_tokens": 20,
+    "total_tokens": 334,
+    "cumulative_total": 1183
+  },
+  {
+    "timestamp": "2026-02-16T09:42:11.769829",
+    "query": "mid level jobs",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 22,
+    "total_tokens": 337,
+    "cumulative_total": 1520
+  },
+  {
+    "timestamp": "2026-02-16T09:57:54.986420",
+    "query": "data science jobs with visa sponsorship",
+    "type": "initial",
+    "prompt_tokens": 529,
+    "completion_tokens": 15,
+    "total_tokens": 544,
+    "cumulative_total": 544
+  },
+  {
+    "timestamp": "2026-02-16T13:14:01.690751",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-16T13:17:44.909815",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-16T13:18:29.005946",
+    "query": "recruiting roles",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 21,
+    "total_tokens": 546,
+    "cumulative_total": 546
+  },
+  {
+    "timestamp": "2026-02-16T13:18:47.979857",
+    "query": "sponsors visas",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 30,
+    "total_tokens": 342,
+    "cumulative_total": 888
+  },
+  {
+    "timestamp": "2026-02-16T13:19:25.559021",
+    "query": "remote only",
+    "type": "refinement",
+    "prompt_tokens": 318,
+    "completion_tokens": 34,
+    "total_tokens": 352,
+    "cumulative_total": 1240
+  },
+  {
+    "timestamp": "2026-02-16T14:08:51.936908",
+    "query": "recruiting roles",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 21,
+    "total_tokens": 546,
+    "cumulative_total": 546
+  },
+  {
+    "timestamp": "2026-02-16T14:08:53.132170",
+    "query": "sponsors visas",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 30,
+    "total_tokens": 342,
+    "cumulative_total": 888
+  },
+  {
+    "timestamp": "2026-02-16T14:08:54.171498",
+    "query": "remote only",
+    "type": "refinement",
+    "prompt_tokens": 318,
+    "completion_tokens": 34,
+    "total_tokens": 352,
+    "cumulative_total": 1240
+  },
+  {
+    "timestamp": "2026-02-16T14:10:01.881749",
+    "query": "recruiting roles",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 21,
+    "total_tokens": 546,
+    "cumulative_total": 546
+  },
+  {
+    "timestamp": "2026-02-16T14:13:19.824052",
+    "query": "recruiting jobs",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 31,
+    "total_tokens": 556,
+    "cumulative_total": 556
+  },
+  {
+    "timestamp": "2026-02-16T14:13:56.567101",
+    "query": "remote only",
+    "type": "refinement",
+    "prompt_tokens": 320,
+    "completion_tokens": 35,
+    "total_tokens": 355,
+    "cumulative_total": 911
+  },
+  {
+    "timestamp": "2026-02-16T14:38:18.328379",
+    "query": "medical device engineer",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 22,
+    "total_tokens": 545,
+    "cumulative_total": 545
+  },
+  {
+    "timestamp": "2026-02-16T14:39:10.243078",
+    "query": "recruiting roles",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 21,
+    "total_tokens": 546,
+    "cumulative_total": 546
+  },
+  {
+    "timestamp": "2026-02-16T14:39:25.489876",
+    "query": "remote jobs only",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 25,
+    "total_tokens": 337,
+    "cumulative_total": 883
+  },
+  {
+    "timestamp": "2026-02-16T14:39:45.592367",
+    "query": "only east coast please",
+    "type": "refinement",
+    "prompt_tokens": 317,
+    "completion_tokens": 29,
+    "total_tokens": 346,
+    "cumulative_total": 1229
+  },
+  {
+    "timestamp": "2026-02-16T14:40:26.652261",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T14:40:48.176787",
+    "query": "on west coast?",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 850
+  },
+  {
+    "timestamp": "2026-02-16T14:41:51.634566",
+    "query": "any jobs for someone with biomedical engineering degree?",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 16,
+    "total_tokens": 549,
+    "cumulative_total": 549
+  },
+  {
+    "timestamp": "2026-02-16T14:42:59.434126",
+    "query": "roles for someone with a mechanical engineer degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 29,
+    "total_tokens": 562,
+    "cumulative_total": 562
+  },
+  {
+    "timestamp": "2026-02-16T14:46:17.613309",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 32,
+    "total_tokens": 565,
+    "cumulative_total": 565
+  },
+  {
+    "timestamp": "2026-02-16T14:47:31.831494",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 26,
+    "total_tokens": 559,
+    "cumulative_total": 559
+  },
+  {
+    "timestamp": "2026-02-16T14:50:33.437258",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 22,
+    "total_tokens": 555,
+    "cumulative_total": 555
+  },
+  {
+    "timestamp": "2026-02-16T14:58:35.780751",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-16T15:00:36.413835",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-16T15:00:41.995535",
+    "query": "at mission-driven companies or nonprofits",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 28,
+    "total_tokens": 343,
+    "cumulative_total": 885
+  },
+  {
+    "timestamp": "2026-02-16T15:00:59.936405",
+    "query": "make it remote",
+    "type": "refinement",
+    "prompt_tokens": 321,
+    "completion_tokens": 31,
+    "total_tokens": 352,
+    "cumulative_total": 1237
+  },
+  {
+    "timestamp": "2026-02-16T15:01:02.201240",
+    "query": "software engineering roles",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 21,
+    "total_tokens": 544,
+    "cumulative_total": 1781
+  },
+  {
+    "timestamp": "2026-02-16T15:01:08.788341",
+    "query": "senior level",
+    "type": "refinement",
+    "prompt_tokens": 311,
+    "completion_tokens": 26,
+    "total_tokens": 337,
+    "cumulative_total": 2118
+  },
+  {
+    "timestamp": "2026-02-16T15:01:13.779752",
+    "query": "with visa sponsorship",
+    "type": "refinement",
+    "prompt_tokens": 316,
+    "completion_tokens": 30,
+    "total_tokens": 346,
+    "cumulative_total": 2464
+  },
+  {
+    "timestamp": "2026-02-16T15:01:18.381614",
+    "query": "product manager jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 18,
+    "total_tokens": 541,
+    "cumulative_total": 3005
+  },
+  {
+    "timestamp": "2026-02-16T15:01:25.254706",
+    "query": "in the bay area",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 22,
+    "total_tokens": 332,
+    "cumulative_total": 3337
+  },
+  {
+    "timestamp": "2026-02-16T15:01:33.948053",
+    "query": "above 150k",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 28,
+    "total_tokens": 343,
+    "cumulative_total": 3680
+  },
+  {
+    "timestamp": "2026-02-16T15:01:42.338221",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 22,
+    "total_tokens": 555,
+    "cumulative_total": 4235
+  },
+  {
+    "timestamp": "2026-02-16T15:01:54.115845",
+    "query": "entry level",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 26,
+    "total_tokens": 341,
+    "cumulative_total": 4576
+  },
+  {
+    "timestamp": "2026-02-16T15:01:58.096349",
+    "query": "remote or hybrid",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 33,
+    "total_tokens": 348,
+    "cumulative_total": 4924
+  },
+  {
+    "timestamp": "2026-02-16T15:02:01.314566",
+    "query": "recruiting jobs remote only above 100k",
+    "type": "initial",
+    "prompt_tokens": 537,
+    "completion_tokens": 29,
+    "total_tokens": 566,
+    "cumulative_total": 5490
+  },
+  {
+    "timestamp": "2026-02-16T15:02:25.378416",
+    "query": "senior level in california",
+    "type": "refinement",
+    "prompt_tokens": 330,
+    "completion_tokens": 30,
+    "total_tokens": 360,
+    "cumulative_total": 5850
+  },
+  {
+    "timestamp": "2026-02-16T15:05:53.747372",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-16T15:06:28.744096",
+    "query": "at mission-driven companies or nonprofits",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 28,
+    "total_tokens": 343,
+    "cumulative_total": 885
+  },
+  {
+    "timestamp": "2026-02-16T15:09:49.892438",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542
+  },
+  {
+    "timestamp": "2026-02-16T15:09:55.240130",
+    "query": "at mission-driven companies or nonprofits",
+    "type": "refinement",
+    "prompt_tokens": 307,
+    "completion_tokens": 20,
+    "total_tokens": 327,
+    "cumulative_total": 327
+  },
+  {
+    "timestamp": "2026-02-16T15:13:34.116380",
+    "query": "data science josb",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 14,
+    "total_tokens": 539,
+    "cumulative_total": 539
+  },
+  {
+    "timestamp": "2026-02-16T15:14:03.252503",
+    "query": "at mission driven companies",
+    "type": "refinement",
+    "prompt_tokens": 307,
+    "completion_tokens": 19,
+    "total_tokens": 326,
+    "cumulative_total": 865
+  },
+  {
+    "timestamp": "2026-02-16T15:23:12.173516",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T15:23:37.477874",
+    "query": "at mission driven companies",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 853
+  },
+  {
+    "timestamp": "2026-02-16T15:23:44.661340",
+    "query": "make it remote",
+    "type": "refinement",
+    "prompt_tokens": 307,
+    "completion_tokens": 19,
+    "total_tokens": 326,
+    "cumulative_total": 1179
+  },
+  {
+    "timestamp": "2026-02-16T15:28:50.853346",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 1721
+  },
+  {
+    "timestamp": "2026-02-16T15:29:14.903644",
+    "query": "at mission driven companies",
+    "type": "refinement",
+    "prompt_tokens": 311,
+    "completion_tokens": 24,
+    "total_tokens": 335,
+    "cumulative_total": 2056
+  },
+  {
+    "timestamp": "2026-02-16T15:31:26.016527",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T15:31:29.162050",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T15:33:44.017839",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T15:33:57.328684",
+    "query": "at mission driven companies",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 853
+  },
+  {
+    "timestamp": "2026-02-16T15:34:04.888691",
+    "query": "make it remote",
+    "type": "refinement",
+    "prompt_tokens": 307,
+    "completion_tokens": 19,
+    "total_tokens": 326,
+    "cumulative_total": 1179
+  },
+  {
+    "timestamp": "2026-02-16T15:42:08.957557",
+    "query": "software engineering roles",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 21,
+    "total_tokens": 544,
+    "cumulative_total": 1723
+  },
+  {
+    "timestamp": "2026-02-16T15:42:43.043270",
+    "query": "senior level",
+    "type": "refinement",
+    "prompt_tokens": 311,
+    "completion_tokens": 26,
+    "total_tokens": 337,
+    "cumulative_total": 2060
+  },
+  {
+    "timestamp": "2026-02-16T15:42:54.079840",
+    "query": "with visa sponsorship",
+    "type": "refinement",
+    "prompt_tokens": 316,
+    "completion_tokens": 30,
+    "total_tokens": 346,
+    "cumulative_total": 2406
+  },
+  {
+    "timestamp": "2026-02-16T15:45:29.676823",
+    "query": "data science jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 11,
+    "total_tokens": 534,
+    "cumulative_total": 534
+  },
+  {
+    "timestamp": "2026-02-16T15:45:32.535233",
+    "query": "software engineering roles",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 21,
+    "total_tokens": 544,
+    "cumulative_total": 1078
+  },
+  {
+    "timestamp": "2026-02-16T15:45:36.759212",
+    "query": "product manager",
+    "type": "initial",
+    "prompt_tokens": 521,
+    "completion_tokens": 11,
+    "total_tokens": 532,
+    "cumulative_total": 1610
+  },
+  {
+    "timestamp": "2026-02-16T15:50:58.698164",
+    "query": "product manager jobs",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 18,
+    "total_tokens": 541,
+    "cumulative_total": 541
+  },
+  {
+    "timestamp": "2026-02-16T15:51:50.990669",
+    "query": "in the bay area",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 22,
+    "total_tokens": 332,
+    "cumulative_total": 873
+  },
+  {
+    "timestamp": "2026-02-16T15:52:08.325146",
+    "query": "above 150k",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 28,
+    "total_tokens": 343,
+    "cumulative_total": 1216
+  },
+  {
+    "timestamp": "2026-02-16T15:53:21.221394",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 22,
+    "total_tokens": 555,
+    "cumulative_total": 1771
+  },
+  {
+    "timestamp": "2026-02-16T15:55:09.260062",
+    "query": "entry level",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 26,
+    "total_tokens": 341,
+    "cumulative_total": 2112
+  },
+  {
+    "timestamp": "2026-02-16T15:55:19.489949",
+    "query": "remote or hybrid",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 33,
+    "total_tokens": 348,
+    "cumulative_total": 2460
+  },
+  {
+    "timestamp": "2026-02-16T16:05:57.904189",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 23,
+    "total_tokens": 556,
+    "cumulative_total": 3016
+  },
+  {
+    "timestamp": "2026-02-16T16:10:00.391405",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 22,
+    "total_tokens": 555,
+    "cumulative_total": 555
+  },
+  {
+    "timestamp": "2026-02-16T16:10:20.708005",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 22,
+    "total_tokens": 555,
+    "cumulative_total": 1110
+  },
+  {
+    "timestamp": "2026-02-16T16:11:51.583437",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 23,
+    "total_tokens": 556,
+    "cumulative_total": 556
+  },
+  {
+    "timestamp": "2026-02-16T16:12:19.009883",
+    "query": "entry level",
+    "type": "refinement",
+    "prompt_tokens": 316,
+    "completion_tokens": 23,
+    "total_tokens": 339,
+    "cumulative_total": 895
+  },
+  {
+    "timestamp": "2026-02-16T16:12:27.243043",
+    "query": "remote or hybrid",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 30,
+    "total_tokens": 342,
+    "cumulative_total": 1237
+  },
+  {
+    "timestamp": "2026-02-16T16:15:31.118749",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 23,
+    "total_tokens": 556,
+    "cumulative_total": 556
+  },
+  {
+    "timestamp": "2026-02-16T16:15:45.136310",
+    "query": "entry level",
+    "type": "refinement",
+    "prompt_tokens": 316,
+    "completion_tokens": 23,
+    "total_tokens": 339,
+    "cumulative_total": 895
+  },
+  {
+    "timestamp": "2026-02-16T16:15:54.799759",
+    "query": "remote or hybrid",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 30,
+    "total_tokens": 342,
+    "cumulative_total": 1237
+  },
+  {
+    "timestamp": "2026-02-16T16:19:56.248473",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 23,
+    "total_tokens": 556,
+    "cumulative_total": 556
+  },
+  {
+    "timestamp": "2026-02-16T16:20:00.123522",
+    "query": "entry level",
+    "type": "refinement",
+    "prompt_tokens": 316,
+    "completion_tokens": 23,
+    "total_tokens": 339,
+    "cumulative_total": 895
+  },
+  {
+    "timestamp": "2026-02-16T16:20:02.788177",
+    "query": "remote or hybrid",
+    "type": "refinement",
+    "prompt_tokens": 312,
+    "completion_tokens": 30,
+    "total_tokens": 342,
+    "cumulative_total": 342
+  },
+  {
+    "timestamp": "2026-02-16T16:21:56.872850",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 22,
+    "total_tokens": 555,
+    "cumulative_total": 555
+  },
+  {
+    "timestamp": "2026-02-16T16:22:00.810541",
+    "query": "entry level",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 26,
+    "total_tokens": 341,
+    "cumulative_total": 896
+  },
+  {
+    "timestamp": "2026-02-16T16:22:05.025064",
+    "query": "remote or hybrid",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 33,
+    "total_tokens": 348,
+    "cumulative_total": 348
+  },
+  {
+    "timestamp": "2026-02-16T16:23:18.384729",
+    "query": "roles for someone with a mechanical engineering degree",
+    "type": "initial",
+    "prompt_tokens": 533,
+    "completion_tokens": 22,
+    "total_tokens": 555,
+    "cumulative_total": 555
+  },
+  {
+    "timestamp": "2026-02-16T16:23:30.618135",
+    "query": "entry level",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 26,
+    "total_tokens": 341,
+    "cumulative_total": 896
+  },
+  {
+    "timestamp": "2026-02-16T16:23:42.996722",
+    "query": "remote or hybrid",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 33,
+    "total_tokens": 348,
+    "cumulative_total": 1244
+  },
+  {
+    "timestamp": "2026-02-16T16:24:48.497299",
+    "query": "recruiting jobs remote only above 100k",
+    "type": "initial",
+    "prompt_tokens": 537,
+    "completion_tokens": 27,
+    "total_tokens": 564,
+    "cumulative_total": 1808
+  },
+  {
+    "timestamp": "2026-02-16T16:25:02.621262",
+    "query": "senior level in california",
+    "type": "refinement",
+    "prompt_tokens": 328,
+    "completion_tokens": 32,
+    "total_tokens": 360,
+    "cumulative_total": 2168
+  },
+  {
+    "timestamp": "2026-02-16T16:26:25.603970",
+    "query": "recruiting jobs remote only above 100k",
+    "type": "initial",
+    "prompt_tokens": 537,
+    "completion_tokens": 27,
+    "total_tokens": 564,
+    "cumulative_total": 564
+  },
+  {
+    "timestamp": "2026-02-16T16:26:26.892098",
+    "query": "recruiting jobs",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 25,
+    "total_tokens": 550,
+    "cumulative_total": 550
+  },
+  {
+    "timestamp": "2026-02-16T16:26:32.598487",
+    "query": "recruiting jobs remote",
+    "type": "initial",
+    "prompt_tokens": 527,
+    "completion_tokens": 19,
+    "total_tokens": 546,
+    "cumulative_total": 1096
+  },
+  {
+    "timestamp": "2026-02-16T16:26:36.829035",
+    "query": "recruiting jobs",
+    "type": "initial",
+    "prompt_tokens": 525,
+    "completion_tokens": 30,
+    "total_tokens": 555,
+    "cumulative_total": 1651
+  },
+  {
+    "timestamp": "2026-02-16T16:26:43.668150",
+    "query": "remote only",
+    "type": "refinement",
+    "prompt_tokens": 319,
+    "completion_tokens": 34,
+    "total_tokens": 353,
+    "cumulative_total": 2004
+  },
+  {
+    "timestamp": "2026-02-16T16:26:47.497814",
+    "query": "above 100k",
+    "type": "refinement",
+    "prompt_tokens": 325,
+    "completion_tokens": 40,
+    "total_tokens": 365,
+    "cumulative_total": 2369
+  },
+  {
+    "timestamp": "2026-02-16T16:32:38.953824",
+    "query": "recruiting jobs remote only above 100k",
+    "type": "initial",
+    "prompt_tokens": 537,
+    "completion_tokens": 27,
+    "total_tokens": 564,
+    "cumulative_total": 564
+  },
+  {
+    "timestamp": "2026-02-16T16:59:05.419833",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542,
+    "estimated_cost": 8.985e-05
+  },
+  {
+    "timestamp": "2026-02-16T16:59:31.254022",
+    "query": "at mission driven companies",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 311,
+    "completion_tokens": 24,
+    "total_tokens": 335,
+    "cumulative_total": 877,
+    "estimated_cost": 6.105e-05
+  },
+  {
+    "timestamp": "2026-02-16T16:59:39.657474",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 27,
+    "total_tokens": 342,
+    "cumulative_total": 1219,
+    "estimated_cost": 6.345e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:06:03.257652",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542,
+    "estimated_cost": 8.985e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:06:34.361254",
+    "query": "at mission driven companies",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 311,
+    "completion_tokens": 24,
+    "total_tokens": 335,
+    "cumulative_total": 877,
+    "estimated_cost": 6.105e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:06:42.514508",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 315,
+    "completion_tokens": 27,
+    "total_tokens": 342,
+    "cumulative_total": 1219,
+    "estimated_cost": 6.345e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:08:19.219685",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 523,
+    "completion_tokens": 19,
+    "total_tokens": 542,
+    "cumulative_total": 542,
+    "estimated_cost": 8.985e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:09:36.166646",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:10:32.961671",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:10:51.074540",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:10:56.802827",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:13:06.659434",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:13:16.585516",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:13:45.085035",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:15:10.260512",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:15:27.148353",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:15:37.390017",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:16:55.019997",
+    "query": "something technical at a startup",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 520,
+    "completion_tokens": 13,
+    "total_tokens": 533,
+    "cumulative_total": 4062,
+    "estimated_cost": 8.579999999999998e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:17:10.094416",
+    "query": "engineering roles specifically",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 13,
+    "total_tokens": 318,
+    "cumulative_total": 4380,
+    "estimated_cost": 5.3549999999999994e-05
+  },
+  {
+    "timestamp": "2026-02-16T17:17:27.470580",
+    "query": "early stage companies in the bay area",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 311,
+    "completion_tokens": 22,
+    "total_tokens": 333,
+    "cumulative_total": 4713,
+    "estimated_cost": 5.9850000000000005e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:27:16.859222",
+    "query": "React frontend developer jobs in Austin Texas",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 524,
+    "completion_tokens": 20,
+    "total_tokens": 544,
+    "cumulative_total": 544,
+    "estimated_cost": 9.06e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:28:38.781054",
+    "query": "DevOps engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 518,
+    "completion_tokens": 15,
+    "total_tokens": 533,
+    "cumulative_total": 533,
+    "estimated_cost": 8.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:30:00.433665",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:35:42.409145",
+    "query": "marketing jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 514,
+    "completion_tokens": 10,
+    "total_tokens": 524,
+    "cumulative_total": 524,
+    "estimated_cost": 8.31e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:36:03.259893",
+    "query": "at nonprofits",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 835,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:36:30.232264",
+    "query": "hybrid or remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 21,
+    "total_tokens": 326,
+    "cumulative_total": 1161,
+    "estimated_cost": 5.8349999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:29.302968",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:33.176589",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:35.017531",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:35.843040",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:40.316884",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:41.676023",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:42.821179",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:47.862272",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:49.961248",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:51.042408",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:54.851221",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:56.669337",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:57.954971",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:38:58.867309",
+    "query": "at fast growing tech companies",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 17,
+    "total_tokens": 322,
+    "cumulative_total": 5540,
+    "estimated_cost": 5.594999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:39:00.614360",
+    "query": "senior level above 150k",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 317,
+    "completion_tokens": 28,
+    "total_tokens": 345,
+    "cumulative_total": 5885,
+    "estimated_cost": 6.434999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:39:01.816674",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6412,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:39:05.685933",
+    "query": "at fintech companies",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 6729,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:39:09.216538",
+    "query": "remote senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 306,
+    "completion_tokens": 24,
+    "total_tokens": 330,
+    "cumulative_total": 7059,
+    "estimated_cost": 6.0299999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:39:10.756017",
+    "query": "marketing jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 514,
+    "completion_tokens": 10,
+    "total_tokens": 524,
+    "cumulative_total": 7583,
+    "estimated_cost": 8.31e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:39:53.971328",
+    "query": "at nonprofits",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 7894,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T19:39:55.503329",
+    "query": "hybrid or remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 21,
+    "total_tokens": 326,
+    "cumulative_total": 8220,
+    "estimated_cost": 5.8349999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:14:59.541358",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:04.726912",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:06.825129",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:07.622133",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:14.780186",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:15.924929",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:17.325320",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:21.881124",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:23.905819",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:25.020811",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:29.787876",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:32.211318",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:35.148772",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:36.171872",
+    "query": "at fast growing tech companies",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 17,
+    "total_tokens": 322,
+    "cumulative_total": 5540,
+    "estimated_cost": 5.594999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:38.936591",
+    "query": "senior level above 150k",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 317,
+    "completion_tokens": 28,
+    "total_tokens": 345,
+    "cumulative_total": 5885,
+    "estimated_cost": 6.434999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:40.594659",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6412,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:44.831677",
+    "query": "at fintech companies",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 6729,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:46.811232",
+    "query": "remote senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 306,
+    "completion_tokens": 24,
+    "total_tokens": 330,
+    "cumulative_total": 7059,
+    "estimated_cost": 6.0299999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:15:51.660636",
+    "query": "marketing jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 514,
+    "completion_tokens": 10,
+    "total_tokens": 524,
+    "cumulative_total": 7583,
+    "estimated_cost": 8.31e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:16:56.930709",
+    "query": "at nonprofits",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 7894,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:16:58.596168",
+    "query": "hybrid or remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 305,
+    "completion_tokens": 21,
+    "total_tokens": 326,
+    "cumulative_total": 8220,
+    "estimated_cost": 5.8349999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:27:29.081060",
+    "query": "marketing jobs at nonprofits",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 518,
+    "completion_tokens": 14,
+    "total_tokens": 532,
+    "cumulative_total": 532,
+    "estimated_cost": 8.61e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:31:03.993102",
+    "query": "marketing coordinator at nonprofit organization",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 520,
+    "completion_tokens": 16,
+    "total_tokens": 536,
+    "cumulative_total": 536,
+    "estimated_cost": 8.759999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:30.288963",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:34.714053",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:35.850921",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:36.620754",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:40.828267",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:42.021386",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:43.386830",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:48.604382",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:49.935337",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:50.841240",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:54.865941",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:56.754813",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:57.918939",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:58.705124",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5535,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:34:59.395865",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5868,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:35:00.111177",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6395,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:35:04.369725",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 6706,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:35:05.707057",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:35:06.668088",
+    "query": "marketing manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 13,
+    "total_tokens": 529,
+    "cumulative_total": 7556,
+    "estimated_cost": 8.52e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:35:13.231727",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 299,
+    "completion_tokens": 16,
+    "total_tokens": 315,
+    "cumulative_total": 7871,
+    "estimated_cost": 5.4449999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:35:14.477355",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 304,
+    "completion_tokens": 21,
+    "total_tokens": 325,
+    "cumulative_total": 8196,
+    "estimated_cost": 5.8200000000000005e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:42:33.819414",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:47:27.426372",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:48:39.225405",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:50:59.092690",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:56:04.109863",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T20:58:17.639552",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:00:12.201360",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:02:49.701926",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:04:38.630575",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:04:44.091366",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:04:46.783929",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:04:48.008116",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:04:53.211109",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:04:54.652958",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:04:56.093535",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:01.475735",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:03.217941",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:04.389731",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:09.359931",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:11.673226",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:13.155166",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:17.551818",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5535,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:19.431057",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5868,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:20.758146",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6395,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:24.719965",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 6706,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:26.246626",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:05:27.094123",
+    "query": "marketing manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 13,
+    "total_tokens": 529,
+    "cumulative_total": 7556,
+    "estimated_cost": 8.52e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:06:27.604654",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 299,
+    "completion_tokens": 16,
+    "total_tokens": 315,
+    "cumulative_total": 7871,
+    "estimated_cost": 5.4449999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:06:29.460228",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 304,
+    "completion_tokens": 21,
+    "total_tokens": 325,
+    "cumulative_total": 8196,
+    "estimated_cost": 5.8200000000000005e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:10:54.295206",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:10:58.816379",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:00.849570",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:01.805845",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:06.293111",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:08.146083",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:09.388581",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:14.095820",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:16.504876",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:17.674391",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:21.782605",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:24.357201",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:26.104705",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:30.641533",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5535,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:32.066265",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5868,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:33.813505",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6395,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:43.299170",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 6706,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:48.471184",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:11:49.736682",
+    "query": "marketing manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 13,
+    "total_tokens": 529,
+    "cumulative_total": 7556,
+    "estimated_cost": 8.52e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:12:57.680771",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 299,
+    "completion_tokens": 16,
+    "total_tokens": 315,
+    "cumulative_total": 7871,
+    "estimated_cost": 5.4449999999999995e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:12:59.079080",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 304,
+    "completion_tokens": 21,
+    "total_tokens": 325,
+    "cumulative_total": 8196,
+    "estimated_cost": 5.8200000000000005e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:17:55.561273",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:01.070189",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:02.862415",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:03.961407",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:10.514209",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:12.395260",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:13.706093",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:18.401274",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:20.250519",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:21.993389",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:27.121454",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:29.670205",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:31.200804",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:36.036015",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5535,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:37.565954",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5868,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:38.884939",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6395,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:43.013639",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 6706,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T21:18:44.423509",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:01:17.534722",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:03:27.976599",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:26.585379",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:33.007525",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:36.108074",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:37.836082",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:43.987605",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:45.484149",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:46.929020",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:52.066757",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:55.196649",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:08:56.900072",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:01.374259",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:04.352217",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:06.374312",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:13.147682",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5535,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:16.614981",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5868,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:18.787617",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6395,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:24.977246",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 6706,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:09:27.409654",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:36.791963",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:41.417775",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:43.757437",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:44.786704",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:50.534088",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:51.789467",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:53.118650",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:57.738038",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:13:59.282427",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:00.562005",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:05.340211",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:07.404976",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:09.097879",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:13.305414",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5535,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:14.933542",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5868,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:16.779289",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6395,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:20.984415",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 6706,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:14:24.255476",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:13.031020",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:19.993666",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 851,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:22.894292",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 1178,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:24.121799",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1705,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:29.255920",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2023,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:30.338720",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2348,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:31.852149",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2875,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:36.818388",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3194,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:38.875697",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3529,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:40.344352",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4056,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:44.290777",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4372,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:46.469033",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4691,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:48.290784",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5218,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:53.364852",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5535,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:55.660381",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5868,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:56:57.095586",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6395,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:57:01.604684",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 6706,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T22:57:03.240053",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:20:24.902959",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:20:30.107795",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 838,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:20:32.266370",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 1159,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:24.229725",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:29.832172",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 297,
+    "completion_tokens": 14,
+    "total_tokens": 311,
+    "cumulative_total": 838,
+    "estimated_cost": 5.295e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:31.397111",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 302,
+    "completion_tokens": 19,
+    "total_tokens": 321,
+    "cumulative_total": 1159,
+    "estimated_cost": 5.67e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:32.324521",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1686,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:38.538339",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2004,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:39.933847",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2329,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:40.997589",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2856,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:45.624507",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3175,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:47.649900",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3510,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:48.700698",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4037,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:53.121323",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4353,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:55.091057",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4672,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:27:56.577522",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5199,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:28:01.338964",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5516,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:28:02.877854",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5849,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:28:03.957465",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6376,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:29:15.579716",
+    "query": "at companies that care about social good",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 15,
+    "total_tokens": 324,
+    "cumulative_total": 6700,
+    "estimated_cost": 5.535e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:29:17.304711",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 309,
+    "completion_tokens": 18,
+    "total_tokens": 327,
+    "cumulative_total": 7027,
+    "estimated_cost": 5.714999999999999e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:16.657029",
+    "query": "data engineer jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 527,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:21.322963",
+    "query": "make it remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 14,
+    "total_tokens": 315,
+    "cumulative_total": 842,
+    "estimated_cost": 5.355e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:22.798257",
+    "query": "just show senior positions",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 306,
+    "completion_tokens": 18,
+    "total_tokens": 324,
+    "cumulative_total": 1166,
+    "estimated_cost": 5.6699999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:23.831884",
+    "query": "software engineer positions",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 1693,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:28.765214",
+    "query": "on the east coast",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 15,
+    "total_tokens": 318,
+    "cumulative_total": 2011,
+    "estimated_cost": 5.445e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:30.205946",
+    "query": "specifically in New York",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 15,
+    "total_tokens": 325,
+    "cumulative_total": 2336,
+    "estimated_cost": 5.55e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:31.559240",
+    "query": "machine learning roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 2863,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:36.866715",
+    "query": "senior level only",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 303,
+    "completion_tokens": 16,
+    "total_tokens": 319,
+    "cumulative_total": 3182,
+    "estimated_cost": 5.5049999999999996e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:38.373779",
+    "query": "with 100k+ salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 313,
+    "completion_tokens": 22,
+    "total_tokens": 335,
+    "cumulative_total": 3517,
+    "estimated_cost": 6.015e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:39.566455",
+    "query": "software engineer roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 4044,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:44.727335",
+    "query": "with visa sponsorship",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 15,
+    "total_tokens": 316,
+    "cumulative_total": 4360,
+    "estimated_cost": 5.415e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:46.771619",
+    "query": "remote",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 18,
+    "total_tokens": 319,
+    "cumulative_total": 4679,
+    "estimated_cost": 5.595e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:48.302254",
+    "query": "product manager roles",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 5206,
+    "estimated_cost": 8.4e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:52.561307",
+    "query": "senior level",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 301,
+    "completion_tokens": 16,
+    "total_tokens": 317,
+    "cumulative_total": 5523,
+    "estimated_cost": 5.475e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:54.448870",
+    "query": "above 100k salary",
+    "model": "gpt-4o-mini",
+    "type": "refinement",
+    "prompt_tokens": 310,
+    "completion_tokens": 23,
+    "total_tokens": 333,
+    "cumulative_total": 5856,
+    "estimated_cost": 6.03e-05
+  },
+  {
+    "timestamp": "2026-02-16T23:31:55.740292",
+    "query": "data science jobs",
+    "model": "gpt-4o-mini",
+    "type": "initial",
+    "prompt_tokens": 516,
+    "completion_tokens": 11,
+    "total_tokens": 527,
+    "cumulative_total": 6383,
+    "estimated_cost": 8.4e-05
+  }
+]
