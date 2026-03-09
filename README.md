@@ -1,7 +1,5 @@
 # AI Job Search Engine
 
-A semantic job search engine that understands natural language queries and supports conversational refinement. Built on top of a 100k job dataset.
-
 ## What it does
 
 Search for jobs using plain English and narrow down results through conversation.
